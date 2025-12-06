@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progams</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fit.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo">
+      <img src="logo1-removebg-preview.png" alt="Fitness Logo" />
+
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-item">Home</a></li>
+      <li><a href="fit.html" class="nav-item">Programs</a></li>
+      <li><a href="#" class="nav-item">Tracking</a></li>
+      <li><a href="sub.html" class="nav-item ">Subscriptions</a></li>
+      <li><a href="blog.html" class="nav-item">Blogs</a></li>
+      <li><a href="contact.html" class="nav-item">Contact us</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" placeholder="Search programs" />
+      <button><span>🔍</span></button>
+    </div>
+    <div class="icons">
+      <img src="profile.jpg" alt="User" class="icon" class="profile-img" id="profileToggle"/>
+      <i class="fa fa-heart icon"></i>
+      <i class="fa fa-bell icon"></i>
+    </div>
+  </nav>
+
+ <div class="profile-container">
+  
+      <div class="dropdown" id="dropdownMenu">
+        <p>My Accounts</p>
+        <ul>
+          <li><a href="personal.html">Personal Information</a></li>
+          <li><a href="program.html">My Program</a></li>
+          <li><a href="account.html">Password Manager</a></li>
+          <li><a href="logout.html">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+   <div class="page-wrap">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2 >Filter programsᯤ</h2>
+ 
+      </div>
+    <img src="smoky.jpg" alt="sidebar">
+      
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+     
+
+      <!-- Cards grid -->
+      <section class="cards-grid" aria-label="Program cards">
+        <!-- 1. HIIT Fitness -->
+        <article class="card" data-category="HIIT" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Thompson">
+          <div class="card-thumb"><img src="img1.png" alt="HIIT workout thumbnail" /></div>
+          <h3 class="card-title">HIIT Fitness</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Thompson</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="HIIT Fitness">Subscribe</button>
+        </article>
+
+        <!-- 2. Personal training -->
+        <article class="card" data-category="Personal" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Martine">
+          <div class="card-thumb"><img src="img2.png" alt="Personal training thumbnail" /></div>
+          <h3 class="card-title">Personal training</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Martine</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Personal training">Subscribe</button>
+        </article>
+
+        <!-- 3. Corporate wellness -->
+        <article class="card" data-category="Corporate" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Catherine">
+          <div class="card-thumb"><img src="img3.png" alt="Corporate wellness thumbnail" /></div>
+          <h3 class="card-title">Corporate wellness</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Catherine</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Corporate wellness">Subscribe</button>
+        </article>
+
+        <!-- 4. Nutrition Program -->
+        <article class="card" data-category="Nutrition" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="David">
+          <div class="card-thumb"><img src="img4.png" alt="Nutrition program thumbnail" /></div>
+          <h3 class="card-title">Nutrition Program</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> David</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Nutrition Program">Subscribe</button>
+        </article>
+
+        <!-- 5. Cardio program -->
+        <article class="card" data-category="Cardio" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Catherine">
+          <div class="card-thumb"><img src="img5.png" alt="Cardio program thumbnail" /></div>
+          <h3 class="card-title">Cardio program</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Catherine</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Cardio program">Subscribe</button>
+        </article>
+
+        <!-- 6. Healthcare program -->
+        <article class="card" data-category="Healthcare" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Andrew">
+          <div class="card-thumb"><img src="img6.png" alt="Healthcare program thumbnail" /></div>
+          <h3 class="card-title">Healthcare program</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Andrew</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Healthcare program">Subscribe</button>
+        </article>
+
+        <!-- 7. Weight loss program -->
+        <article class="card" data-category="WeightLoss" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Thompson">
+          <div class="card-thumb"><img src="img7.png" alt="Weight loss program thumbnail" /></div>
+          <h3 class="card-title">Weight loss program</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Thompson</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Weight loss program">Subscribe</button>
+        </article>
+
+        <!-- 8. Strength Training -->
+        <article class="card" data-category="Strength" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Stew">
+          <div class="card-thumb"><img src="img8.png" alt="Strength training thumbnail" /></div>
+          <h3 class="card-title">Strength Training</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Stew</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Strength Training">Subscribe</button>
+        </article>
+
+        <!-- 9. Yoga and meditation -->
+        <article class="card" data-category="Yoga" data-duration="6 weeks" data-session="Daily 1 hour session" data-trainer="Thompson">
+          <div class="card-thumb"><img src="img9.png" alt="Yoga and meditation thumbnail" /></div>
+          <h3 class="card-title">Yoga and meditation</h3>
+          <ul class="card-meta">
+            <li><strong>Duration:</strong> 6 weeks</li>
+            <li><strong>Session:</strong> Daily 1 hour session</li>
+            <li><strong>Trainer:</strong> Thompson</li>
+            <li><strong>Cost:</strong> Rupees: 2500/Month</li>
+          </ul>
+          <button class="btn-subscribe" data-program="Yoga and meditation">Subscribe</button>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-column logo-column">
+        <img src="logo1-removebg-preview.png" alt="Fitness Center Logo" class="logo-img" />
+   
+      </div>
+
+      <div class="footer-column">
+        <h3>About Us</h3>
+        <ul>
+          <li>Who We Are</li>
+          <li>Our Mission</li>
+          <li>How It Works</li>
+          <li>Success</li>
+          <li>Courses</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <ul>
+          <li>Browse</li>
+          <li>Packages</li>
+          <li>Categories</li>
+          <li>Support</li>
+          <li>Blog</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Feature</h3>
+        <ul>
+          <li>HIIT</li>
+          <li>Strength Yoga</li>
+          <li>Cardio</li>
+          <li>Cycling</li>
+        </ul>
+      </div>
+
+      <div class="footer-column contact-column">
+        <h3>Contact & Social</h3>
+        <p>123 Saik Street, Chennai, TN</p>
+        <p>+91-7867980-688</p>
+        <p>Fitness@Fitnessscenter.com</p>
+        
+      </div>
+         <div class="footer-column">
+            <img src="camera-removebg-preview.png" alt="camera">
+      <div class="social-icons">
+        <h3>Follow as on:</h3>
+         <i class="fa-brands fa-youtube" style="color: black;"></i>
+         <i class="fa-brands fa-google" style="color: black;"></i>
+         <i class="fa-brands fa-facebook" style="color: black;"></i>
+         <i class="fa-brands fa-square-twitter" style="color: black;"></i>
+        </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Fitness center. All rights reserved.</p>
+      <p><a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+    </div>
+  </footer>
+ 
+
+<script>
+  
+          // Optional: Highlight active page dynamically
+document.querySelectorAll('.nav-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+    item.classList.add('active');
+  });
+});
+
+const profileToggle = document.getElementById('profileToggle');
+const dropdownMenu = document.getElementById('dropdownMenu');
+
+profileToggle.addEventListener('click', () => {
+  dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+});
+
+// Optional: Hide dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  if (!profileToggle.contains(e.target) && !dropdownMenu.contains(e.target)) {
+    dropdownMenu.style.display = 'none';
+  }
+});
+
+
+// script.js
+
+document.addEventListener("DOMContentLoaded", () => {
+  const checkboxes = Array.from(document.querySelectorAll(".filter-checkbox"));
+  const searchInput = document.getElementById("programSearch");
+  const durationSelect = document.getElementById("durationSelect");
+  const sessionSelect = document.getElementById("sessionSelect");
+  const clearBtn = document.getElementById("clearFilters");
+  const cards = Array.from(document.querySelectorAll(".card"));
+  const toast = document.getElementById("toast");
+
+  function showToast(message) {
+    toast.textContent = message;
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 2000);
+  }
+
+  function getActiveCategories() {
+    return checkboxes.filter(cb => cb.checked).map(cb => cb.value);
+  }
+
+  function matchesText(card, text) {
+    if (!text) return true;
+    const hay = [
+      card.querySelector(".card-title")?.textContent || "",
+      card.dataset.trainer || "",
+      card.dataset.category || ""
+    ].join(" ").toLowerCase();
+    return hay.includes(text.toLowerCase());
+  }
+
+  function matchesCategory(card, categories) {
+    if (categories.length === 0) return true;
+    return categories.includes(card.dataset.category);
+  }
+
+  function matchesDuration(card, duration) {
+    if (!duration) return true;
+    return (card.dataset.duration || "") === duration;
+  }
+
+  function matchesSession(card, session) {
+    if (!session) return true;
+    return (card.dataset.session || "") === session;
+  }
+
+  function applyFilters() {
+    const text = searchInput.value.trim();
+    const categories = getActiveCategories();
+    const duration = durationSelect.value;
+    const session = sessionSelect.value;
+
+    let visibleCount = 0;
+    cards.forEach(card => {
+      const visible =
+        matchesText(card, text) &&
+        matchesCategory(card, categories) &&
+        matchesDuration(card, duration) &&
+        matchesSession(card, session);
+
+      card.style.display = visible ? "" : "none";
+      if (visible) visibleCount++;
+    });
+
+    showToast(visibleCount === cards.length
+      ? "Showing all programs"
+      : `Showing ${visibleCount} of ${cards.length} programs`);
+  }
+
+  searchInput.addEventListener("input", applyFilters);
+  durationSelect.addEventListener("change", applyFilters);
+  sessionSelect.addEventListener("change", applyFilters);
+  checkboxes.forEach(cb => cb.addEventListener("change", applyFilters));
+
+  clearBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    durationSelect.value = "";
+    sessionSelect.value = "";
+    checkboxes.forEach(cb => (cb.checked = false));
+    applyFilters();
+  });
+
+  document.querySelectorAll(".btn-subscribe").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const program = btn.dataset.program || "Program";
+      showToast(`Subscribed to ${program}`);
+      // Hook: add actual subscription logic or navigation here
+    });
+  });
+
+  // Initial render
+  applyFilters();
+});
+
+
+
+</script>
+</body>
+</html>

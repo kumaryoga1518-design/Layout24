@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo">
+      <img src="logo1-removebg-preview.png" alt="Fitness Logo" />
+
+    </div>
+    <ul class="nav-links">
+      <li><a href="#" class="nav-item">Home</a></li>
+      <li><a href="fit.html" class="nav-item">Programs</a></li>
+      <li><a href="#" class="nav-item">Tracking</a></li>
+      <li><a href="sub.html" class="nav-item ">Subscriptions</a></li>
+      <li><a href="blog.html" class="nav-item">Blogs</a></li>
+      <li><a href="contact.html" class="nav-item">Contact us</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" placeholder="Search programs" />
+      <button><span>🔍</span></button>
+    </div>
+    <div class="icons">
+      <img src="profile.jpg" alt="User" class="icon" class="profile-img" id="profileToggle"/>
+      <i class="fa fa-heart icon"></i>
+      <i class="fa fa-bell icon"></i>
+    </div>
+  </nav>
+
+ <div class="profile-container">
+  
+      <div class="dropdown" id="dropdownMenu">
+        <p>My Accounts</p>
+        <ul>
+          <li><a href="personal.html">Personal Information</a></li>
+          <li><a href="program.html">My Program</a></li>
+          <li><a href="account.html">Password Manager</a></li>
+          <li><a href="logout.html">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+
+ <header class="site-header" aria-label="Fitness program hero">
+    <!-- Replace the URL below with your actual hero image -->
+    <div class="hero" role="img" aria-label="Athlete in gym with barbell, dramatic lighting">
+      <div class="hero__overlay"></div>
+
+      <div class="hero__content container">
+        <div class="hero__eyebrow">Lead Your Life</div>
+        <h1 class="hero__title">Transform Your Body</h1>
+
+        <p class="hero__desc">
+          A personalized fitness journey designed to help you build strength, burn fat, and boost confidence —
+          with expert trainers, proven programs, and real results.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#start">Start journey</a>
+          <a class="btn btn--ghost" href="#enquiry" aria-label="Enquiry">Enquiry →</a>
+        </div>
+
+        <div class="hero__social-proof" aria-label="Ratings and trust metrics">
+          <div class="metric">
+            <span class="metric__value">4.9k</span>
+            <span class="metric__label">Ratings+</span>
+          </div>
+          <div class="divider" aria-hidden="true"></div>
+          <div class="metric">
+            <span class="metric__value">60k</span>
+            <span class="metric__label">Trusted customers</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Demo anchors -->
+  <main id="start"></main>
+ <section class="why-choose-us">
+    <div class="container">
+      <h2 class="section-title">Why Choose Us</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <img src="img10.png"alt="Expert Trainers" />
+          <h3>Expert Trainers</h3>
+        </div>
+        <div class="feature-card">
+          <img src="img11.png" alt="Flexible Options" />
+          <h3>Flexible Options</h3>
+        </div>
+        <div class="feature-card">
+          <img src="img12.png" alt="Cutting-Edge Tracking" />
+          <h3>Cutting-Edge Tracking</h3>
+        </div>
+        <div class="feature-card">
+          <img src="img13.png" alt="Community Support" />
+          <h3>Community Support</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="about-us">
+    <div class="container1">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="img14.png" alt="Trainer assisting chest press" />
+        </div>
+        <div class="about-text">
+          <h2>About us</h2>
+          <p>
+            We’re passionate about helping you become the strongest version of yourself. With certified trainers,
+            science-backed programs, and a community that motivates you every step of the way, we make fitness simple,
+            accessible, and effective — for everyone.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+ <section class="programs">
+    <div class="container2">
+      <h2 class="section-title">Popular Programs</h2>
+      <div class="program-grid">
+        <!-- Program Card -->
+        <div class="program-card">
+          <img src="img15.png" alt="Yoga for Beginners" />
+          <div class="program-info">
+            <h3>Yoga for Beginners</h3>
+            <ul>
+              <li><strong>Duration:</strong> 6 weeks</li>
+              <li><strong>Benefit:</strong> Improve Flexibility</li>
+              <li><strong>Trainer:</strong> Thompson</li>
+              <li><strong>Cost:</strong> ₹2500/Month</li>
+            </ul>
+            <a href="#start" class="btn">Start now</a>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <img src="img16.png" alt="HIIT & Cross fit" />
+          <div class="program-info">
+            <h3>HIIT & Cross fit</h3>
+            <ul>
+              <li><strong>Duration:</strong> 6 weeks</li>
+              <li><strong>Benefit:</strong> Improve Flexibility</li>
+              <li><strong>Trainer:</strong> Thompson</li>
+              <li><strong>Cost:</strong> ₹2500/Month</li>
+            </ul>
+            <a href="#start" class="btn">Start now</a>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <img src="img17.png" alt="Nutrition for beginners" />
+          <div class="program-info">
+            <h3>Nutrition for Beginners</h3>
+            <ul>
+              <li><strong>Duration:</strong> 6 weeks</li>
+              <li><strong>Benefit:</strong> Improve Flexibility</li>
+              <li><strong>Trainer:</strong> Thompson</li>
+              <li><strong>Cost:</strong> ₹2500/Month</li>
+            </ul>
+            <a href="#start" class="btn">Start now</a>
+          </div>
+        </div>
+
+        <div class="program-card">
+          <img src="img10.png" alt="Cardio" />
+          <div class="program-info">
+            <h3>Cardio</h3>
+            <ul>
+              <li><strong>Duration:</strong> 6 weeks</li>
+              <li><strong>Benefit:</strong> Improve Flexibility</li>
+              <li><strong>Trainer:</strong> Thompson</li>
+              <li><strong>Cost:</strong> ₹2500/Month</li>
+            </ul>
+            <a href="#start" class="btn">Start now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+ <section class="plans-section">
+    <h1>Subscription</h1>
+    <div class="plans-container">
+      <!-- Basic Plan -->
+      <div class="plan-card">
+        <h2>Basic Plan</h2>
+        <p class="price">$7/Mon</p>
+        <p class="trial">No Free Trial</p>
+        <ul>
+          <li>✅  Limited Access only</li>
+          <li>❌Group challenges</li>
+          <li> ❌All Resources</li>
+          <li>❌ Nutrition tracking</li>
+          <li>❌ Trainer support</li>
+        </ul>
+        <div class="btns">
+        <button>Subscribe Now</button>
+        <button class="butt">View Details</button>
+        </div>
+      </div>
+
+      <!-- Premium Plan -->
+      <div class="plan-card2">
+        <h2>Premium Plan</h2>
+        <p class="price">$39/Mon</p>
+        <p class="trial">14 Days Free Trial</p>
+        <ul>
+          <li>✅ Access to advanced workouts</li>
+          <li>✅ Group challenges</li>
+          <li>✅ All Resources</li>
+          <li>✅ Nutrition tracking</li>
+          <li>✅ Trainer support</li>
+        </ul>
+       <div class="btns">
+        <button>Subscribe Now</button>
+        <button class="butt">View Details</button>
+        </div>
+      </div>
+
+      <!-- Standard Plan -->
+      <div class="plan-card3">
+        <h2>Standard Plan</h2>
+        <p class="price">$19/Mon</p>
+        <p class="trial">7 Days Free Trial</p>
+        <ul>
+          <li>✅ Access to advanced workouts</li>
+          <li>✅ Group challenges</li>
+          <li>❌ All Resources</li>
+          <li>❌ Nutrition tracking</li>
+          <li>❌ Trainer support</li>
+        </ul>
+        <div class="btns">
+        <button>Subscribe Now</button>
+        <button class="butt">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="trainers">
+    <div class="container3">
+      <h2 class="section-title">Our Trainers</h2>
+      <div class="trainer-grid">
+        <div class="trainer-card">
+          <img src="img18.png" alt="Emma Thompson" />
+          <h3>Emma Thompson</h3>
+          <p><strong>Specialty:</strong> Nutrition & Weight Loss</p>
+          <p><strong>Certifications:</strong> ACE Certified Specialist</p>
+          <p><strong>Experience:</strong> 7 years in nutrition + training</p>
+        </div>
+
+        <div class="trainer-card">
+          <img src="img19.png" alt="John Carter" />
+          <h3>John Carter</h3>
+          <p><strong>Specialty:</strong> Yoga & Mindfulness</p>
+          <p><strong>Certifications:</strong> Yoga Alliance RYT-100</p>
+          <p><strong>Experience:</strong> 6 years in holistic wellness</p>
+        </div>
+
+        <div class="trainer-card">
+          <img src="img20.png" alt="Sophiya Mart" />
+          <h3>Sophiya Mart</h3>
+          <p><strong>Specialty:</strong> Nutrition & Weight Loss</p>
+          <p><strong>Certifications:</strong> ACE Certified Specialist</p>
+          <p><strong>Experience:</strong> 7 years in nutrition + training</p>
+        </div>
+
+        <div class="trainer-card">
+          <img src="img21.png" alt="David Thompson" />
+          <h3>David Thompson</h3>
+          <p><strong>Specialty:</strong> HIIT & Cross fit</p>
+          <p><strong>Certifications:</strong> CrossFit Level 2 Coach</p>
+          <p><strong>Experience:</strong> 10 years in functional fitness</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Optional: Highlight active page dynamically
+document.querySelectorAll('.nav-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+    item.classList.add('active');
+  });
+});
+
+
+
+const profileToggle = document.getElementById('profileToggle');
+const dropdownMenu = document.getElementById('dropdownMenu');
+
+profileToggle.addEventListener('click', () => {
+  dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+});
+
+// Optional: Hide dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  if (!profileToggle.contains(e.target) && !dropdownMenu.contains(e.target)) {
+    dropdownMenu.style.display = 'none';
+  }
+});
+  </script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="logout.css">
+</head>
+</head>
+<body>
+     <nav class="navbar">
+    <div class="logo">
+      <img src="logo1-removebg-preview.png" alt="Fitness Logo" />
+
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-item">Home</a></li>
+      <li><a href="fit.html" class="nav-item">Programs</a></li>
+      <li><a href="#" class="nav-item">Tracking</a></li>
+      <li><a href="sub.html" class="nav-item ">Subscriptions</a></li>
+      <li><a href="blog.html" class="nav-item">Blogs</a></li>
+      <li><a href="contact.html" class="nav-item">Contact us</a></li>
+    </ul>
+    <div class="search-bar">
+      <input type="text" placeholder="Search programs" />
+      <button><span>🔍</span></button>
+    </div>
+    <div class="icons">
+      <img src="profile.jpg" alt="User" class="icon" class="profile-img" id="profileToggle"/>
+      <i class="fa fa-heart icon"></i>
+      <i class="fa fa-bell icon"></i>
+    </div>
+  </nav>
+<div class="profile-container">
+  
+      <div class="dropdown" id="dropdownMenu">
+        <p>My Accounts</p>
+        <ul>
+          <li><a href="personal.html">Personal Information</a></li>
+          <li><a href="program.html">My Program</a></li>
+          <li><a href="account.html">Password Manager</a></li>
+          <li><a href="logout.html">Logout</a></li>
+        </ul>
+      </div>
+</div>
+  <main class="account">
+    <aside class="sidebar">
+      <h1 class="title">My Account</h1>
+      <nav class="nav1">
+        <a href="personal.html" class="nav1-link">Personal Information</a>
+        <a href="program.html" class="nav1-link">My program</a>
+        <a href="account.html" class="nav1-link">Password Manager</a>
+        <a href="logout.html" class="nav1-link active">Logout</a>
+      </nav>
+    </aside>
+
+    <section class="content">
+      <h2 class="section-title">Log Out</h2>
+      <p class="confirm-text">Are you sure, you want to log out?</p>
+     <a href="personal.html">
+      <button class="btn logout-btn">Yes, Logout</button></a>
+    </section>
+
+
+ <script>
+      // Optional: Highlight active page dynamically
+document.querySelectorAll('.nav-item').forEach(item => {
+  item.addEventListener('click', () => {
+    document.querySelectorAll('.nav-item').forEach(i => i.classList.remove('active'));
+    item.classList.add('active');
+  });
+});
+
+const profileToggle = document.getElementById('profileToggle');
+const dropdownMenu = document.getElementById('dropdownMenu');
+
+profileToggle.addEventListener('click', () => {
+  dropdownMenu.style.display = dropdownMenu.style.display === 'block' ? 'none' : 'block';
+});
+
+// Optional: Hide dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  if (!profileToggle.contains(e.target) && !dropdownMenu.contains(e.target)) {
+    dropdownMenu.style.display = 'none';
+  }
+});
+
+function showSuccess() {
+      const img = document.getElementById('successImage');
+      img.style.display = 'block';
+    }
+
+
+</script>
+</body>
+</html>
